@@ -1,39 +1,66 @@
 # Samsung TV Plus for TiviMate
 
-Generated on: 2026-12-28 03:44:55 UTC
+Generated on: 2026-12-29 19:21:36 UTC
 
-## Files
+## Combined (all regions)
 
-- `samsung_tvplus.m3u` - M3U playlist file for TiviMate
-- `samsung_tvplus.xml` - EPG (Electronic Program Guide) XML file
+- Playlist: [`samsung_tvplus_all.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_all.m3u)
+- EPG (gzipped): [`samsung_tvplus_all.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_all.xml.gz)
 
-## TiviMate Setup
-
-1. In TiviMate, go to Settings → Playlists
-2. Add a new playlist using the raw GitHub URL for the M3U file:
+### TiviMate setup (combined)
+1. Settings → Playlists → Add playlist
    ```
-   https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/output/samsung_tvplus.m3u
+   https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_all.m3u
    ```
-3. For EPG, go to Settings → EPG and add:
+2. Settings → EPG → Add source
    ```
-   https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/output/samsung_tvplus.xml
+   https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_all.xml.gz
    ```
+   (Most players accept `.xml.gz` directly.)
 
-## Configuration
+## Per-region playlists
 
-This playlist was generated with the following settings:
+| Region | Playlist | EPG | Channels |
+|--------|----------|-----|----------|
+| `ae` | [`samsung_tvplus_ae.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_ae.m3u) | [`samsung_tvplus_ae.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_ae.xml.gz) | 51 |
+| `at` | [`samsung_tvplus_at.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_at.m3u) | [`samsung_tvplus_at.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_at.xml.gz) | 179 |
+| `au` | [`samsung_tvplus_au.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_au.m3u) | [`samsung_tvplus_au.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_au.xml.gz) | 221 |
+| `be` | [`samsung_tvplus_be.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_be.m3u) | [`samsung_tvplus_be.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_be.xml.gz) | 100 |
+| `br` | [`samsung_tvplus_br.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_br.m3u) | [`samsung_tvplus_br.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_br.xml.gz) | 161 |
+| `ca` | [`samsung_tvplus_ca.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_ca.m3u) | [`samsung_tvplus_ca.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_ca.xml.gz) | 296 |
+| `ch` | [`samsung_tvplus_ch.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_ch.m3u) | [`samsung_tvplus_ch.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_ch.xml.gz) | 190 |
+| `de` | [`samsung_tvplus_de.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_de.m3u) | [`samsung_tvplus_de.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_de.xml.gz) | 220 |
+| `dk` | [`samsung_tvplus_dk.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_dk.m3u) | [`samsung_tvplus_dk.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_dk.xml.gz) | 147 |
+| `eg` | [`samsung_tvplus_eg.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_eg.m3u) | [`samsung_tvplus_eg.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_eg.xml.gz) | 33 |
+| `es` | [`samsung_tvplus_es.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_es.m3u) | [`samsung_tvplus_es.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_es.xml.gz) | 192 |
+| `fi` | [`samsung_tvplus_fi.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_fi.m3u) | [`samsung_tvplus_fi.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_fi.xml.gz) | 115 |
+| `fr` | [`samsung_tvplus_fr.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_fr.m3u) | [`samsung_tvplus_fr.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_fr.xml.gz) | 190 |
+| `gb` | [`samsung_tvplus_gb.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_gb.m3u) | [`samsung_tvplus_gb.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_gb.xml.gz) | 282 |
+| `ie` | [`samsung_tvplus_ie.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_ie.m3u) | [`samsung_tvplus_ie.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_ie.xml.gz) | 63 |
+| `in` | [`samsung_tvplus_in.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_in.m3u) | [`samsung_tvplus_in.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_in.xml.gz) | 201 |
+| `it` | [`samsung_tvplus_it.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_it.m3u) | [`samsung_tvplus_it.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_it.xml.gz) | 195 |
+| `kr` | [`samsung_tvplus_kr.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_kr.m3u) | [`samsung_tvplus_kr.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_kr.xml.gz) | 155 |
+| `lu` | [`samsung_tvplus_lu.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_lu.m3u) | [`samsung_tvplus_lu.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_lu.xml.gz) | 70 |
+| `mx` | [`samsung_tvplus_mx.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_mx.m3u) | [`samsung_tvplus_mx.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_mx.xml.gz) | 186 |
+| `nl` | [`samsung_tvplus_nl.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_nl.m3u) | [`samsung_tvplus_nl.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_nl.xml.gz) | 180 |
+| `no` | [`samsung_tvplus_no.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_no.m3u) | [`samsung_tvplus_no.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_no.xml.gz) | 148 |
+| `nz` | [`samsung_tvplus_nz.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_nz.m3u) | [`samsung_tvplus_nz.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_nz.xml.gz) | 204 |
+| `ph` | [`samsung_tvplus_ph.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_ph.m3u) | [`samsung_tvplus_ph.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_ph.xml.gz) | 106 |
+| `pt` | [`samsung_tvplus_pt.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_pt.m3u) | [`samsung_tvplus_pt.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_pt.xml.gz) | 46 |
+| `sa` | [`samsung_tvplus_sa.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_sa.m3u) | [`samsung_tvplus_sa.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_sa.xml.gz) | 45 |
+| `se` | [`samsung_tvplus_se.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_se.m3u) | [`samsung_tvplus_se.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_se.xml.gz) | 169 |
+| `sg` | [`samsung_tvplus_sg.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_sg.m3u) | [`samsung_tvplus_sg.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_sg.xml.gz) | 100 |
+| `th` | [`samsung_tvplus_th.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_th.m3u) | [`samsung_tvplus_th.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_th.xml.gz) | 93 |
+| `us` | [`samsung_tvplus_us.m3u`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_us.m3u) | [`samsung_tvplus_us.xml.gz`](https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_us.xml.gz) | 815 |
+
+## Configuration used
 - Regions: all
 - Groups: All
 - Include DRM: True
-- Starting Channel Number: 1
-- Sort By: chno
-
-## Automatic Updates
-
-This playlist is automatically updated daily at midnight UTC via GitHub Actions.
+- Sort by: chno
 
 ## Notes
-
-- DRM-protected channels are marked with [DRM] suffix
-- Some channels may require compatible players that support DRM
-- EPG data is region-specific and updates daily
+- DRM channels are marked with `[DRM]`.
+- EPG files are gzip-compressed to stay under GitHub’s 100 MB limit.
+- Playlist headers already contain the correct `url-tvg` / `x-tvg-url`.
+- Updated daily via GitHub Actions.
