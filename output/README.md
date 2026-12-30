@@ -1,4 +1,4 @@
-# Samsung TV Plus for TiviMate
+# Samsung TV Plus for TiviMate [![Generate Samsung TV Plus Playlist](https://github.com/BuddyChewChew/samsungtvplus/actions/workflows/generate-playlist.yml/badge.svg)](https://github.com/BuddyChewChew/samsungtvplus/actions/workflows/generate-playlist.yml)
 
 Generated on: 2026-12-30 03:59:22 UTC
 
