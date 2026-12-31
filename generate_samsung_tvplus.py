@@ -9,6 +9,8 @@ Samsung TV Plus M3U and EPG Generator for TiviMate
 import os
 import json
 import gzip
+import time
+import random
 import requests
 from datetime import datetime, timezone
 from io import BytesIO
@@ -38,15 +40,47 @@ START_CHNO = int(os.getenv("START_CHNO", "1"))
 SORT_BY = os.getenv("SORT_BY", "chno")                 # "chno" or "name"
 GENERATE_REGIONS = os.getenv("GENERATE_REGIONS", "true").lower() == "true"
 
+# Retry settings for rate-limiting / transient errors
+MAX_RETRIES = 5
+BASE_BACKOFF = 8          # seconds
+MAX_BACKOFF = 90
+
 # ---------------------------------------------------------------------------
 # Helpers
 # ---------------------------------------------------------------------------
-def download_and_decompress(url: str) -> bytes:
-    print(f"Downloading {url}...")
-    resp = requests.get(url, timeout=TIMEOUT)
-    resp.raise_for_status()
-    with gzip.GzipFile(fileobj=BytesIO(resp.content)) as gz:
-        return gz.read()
+def download_and_decompress(url: str, retries: int = MAX_RETRIES) -> bytes:
+    """Download a .gz URL and return decompressed bytes.
+    Retries on 429 / 5xx with exponential backoff + jitter.
+    """
+    last_exc = None
+    for attempt in range(retries + 1):
+        try:
+            print(f"Downloading {url}..." + (f" (attempt {attempt + 1})" if attempt else ""))
+            resp = requests.get(url, timeout=TIMEOUT)
+            if resp.status_code == 429 or resp.status_code >= 500:
+                raise requests.HTTPError(
+                    f"{resp.status_code} Client Error: {resp.reason} for url: {url}",
+                    response=resp,
+                )
+            resp.raise_for_status()
+            with gzip.GzipFile(fileobj=BytesIO(resp.content)) as gz:
+                return gz.read()
+        except (requests.RequestException, OSError) as e:
+            last_exc = e
+            if attempt >= retries:
+                break
+            # Exponential backoff with jitter; respect Retry-After if present
+            retry_after = None
+            if getattr(e, "response", None) is not None:
+                ra = e.response.headers.get("Retry-After")
+                if ra and ra.isdigit():
+                    retry_after = int(ra)
+            sleep_for = retry_after if retry_after is not None else min(
+                MAX_BACKOFF, BASE_BACKOFF * (2 ** attempt) + random.uniform(0, 3)
+            )
+            print(f"  Transient error ({e}). Sleeping {sleep_for:.1f}s before retry...")
+            time.sleep(sleep_for)
+    raise last_exc
 
 def get_channel_data() -> dict:
     data = download_and_decompress(APP_URL)
@@ -246,6 +280,10 @@ def main() -> None:
     channel_counts = {}
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
+    # Cache for the combined EPG so we never re-download it on fallback
+    epg_all_content: bytes | None = None
+    epg_all_name = "samsung_tvplus_all.xml.gz"
+
     # ------------------------------------------------------------------
     # 1. Combined "all" playlist + EPG  (sorted & grouped by region)
     # ------------------------------------------------------------------
@@ -270,22 +308,21 @@ def main() -> None:
 
         print(f"Channels: {len(all_channels)}")
 
-        epg_all = get_epg_data("all")
-        epg_all_name = "samsung_tvplus_all.xml.gz"
-        save_gzipped(epg_all, OUTPUT_DIR / epg_all_name)
+        epg_all_content = get_epg_data("all")
+        save_gzipped(epg_all_content, OUTPUT_DIR / epg_all_name)
 
         m3u_all = generate_m3u(
             data,
             all_channels,
             epg_filename=epg_all_name,
             playlist_name="Samsung TV Plus (All)",
-            sort_by_region=True,          # <-- sort by region
+            sort_by_region=True,          # sort by region
         )
         save_text(m3u_all, OUTPUT_DIR / "samsung_tvplus_all.m3u")
         channel_counts["all"] = len(all_channels)
 
     # ------------------------------------------------------------------
-    # 2. Per-region playlists + EPGs  (unchanged)
+    # 2. Per-region playlists + EPGs
     # ------------------------------------------------------------------
     if GENERATE_REGIONS:
         for region in sorted(target_regions):
@@ -298,15 +335,29 @@ def main() -> None:
             print(f"Channels: {len(region_channels)}")
             channel_counts[region] = len(region_channels)
 
-            # EPG for this region
+            # EPG for this region – retry on 429, fall back to cached "all" EPG
+            epg_name = f"samsung_tvplus_{region}.xml.gz"
             try:
                 epg_content = get_epg_data(region)
             except Exception as e:
                 print(f"  Warning: could not download EPG for {region}: {e}")
-                epg_content = get_epg_data("all")
+                if epg_all_content is not None:
+                    print("  Using previously downloaded 'all' EPG as fallback")
+                    epg_content = epg_all_content
+                else:
+                    # Last resort: try to fetch "all" once more
+                    try:
+                        print("  Attempting to download 'all' EPG as fallback...")
+                        epg_all_content = get_epg_data("all")
+                        epg_content = epg_all_content
+                    except Exception as e2:
+                        print(f"  Fallback also failed ({e2}). Skipping EPG file for {region}.")
+                        # Still write the M3U, just point it at the all EPG URL
+                        epg_name = epg_all_name
+                        epg_content = None
 
-            epg_name = f"samsung_tvplus_{region}.xml.gz"
-            save_gzipped(epg_content, OUTPUT_DIR / epg_name)
+            if epg_content is not None:
+                save_gzipped(epg_content, OUTPUT_DIR / epg_name)
 
             m3u = generate_m3u(
                 data,
@@ -315,6 +366,9 @@ def main() -> None:
                 playlist_name=f"Samsung TV Plus ({region.upper()})",
             )
             save_text(m3u, OUTPUT_DIR / f"samsung_tvplus_{region}.m3u")
+
+            # Small polite pause between regions to reduce chance of 429
+            time.sleep(1.5)
 
     # ------------------------------------------------------------------
     # README
