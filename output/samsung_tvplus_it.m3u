@@ -268,7 +268,7 @@ https://jmp2.uk/stvp-IT700008NG
 https://jmp2.uk/stvp-ITBC11000108G
 #EXTINF:-1 tvg-id="IT4100006D3" tvg-name="Holiday Fireplace Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/IT4100006D3_20261201T054025.png" group-title="Entertainment" tvg-chno="4759",Holiday Fireplace Vibes
 https://jmp2.uk/stvp-IT4100006D3
-#EXTINF:-1 tvg-id="IT4100005WD" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/IT4100005WD_20261201T054004.png" group-title="Travel" tvg-chno="4760",Christmas Vibes
+#EXTINF:-1 tvg-id="IT4100005WD" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/IT4100005WD_20261201T054004.png" group-title="Entertainment" tvg-chno="4760",Christmas Vibes
 https://jmp2.uk/stvp-IT4100005WD
 #EXTINF:-1 tvg-id="ITBA1500001R6" tvg-name="Deluxe Lounge HD" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBA1500001R6_20260915T041813SQUARE.png" group-title="Musica e Ambient" tvg-chno="4761",Deluxe Lounge HD
 https://jmp2.uk/stvp-ITBA1500001R6
@@ -288,8 +288,6 @@ https://jmp2.uk/stvp-IT18000076Y
 https://jmp2.uk/stvp-IT2200001FW
 #EXTINF:-1 tvg-id="IT480000143" tvg-name="Teletubbies" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT480000143_20250819T032309SQUARE.png" group-title="Bambini" tvg-chno="4772",Teletubbies
 https://jmp2.uk/stvp-IT480000143
-#EXTINF:-1 tvg-id="IT2000002D1" tvg-name="CAR CITY ADVENTURES" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT2000002D1_20241210T052846SQUARE.png" group-title="Bambini" tvg-chno="4774",CAR CITY ADVENTURES
-https://jmp2.uk/stvp-IT2000002D1
 #EXTINF:-1 tvg-id="ITBC4700001E6" tvg-name="duckTV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBC4700001E6_20241022T051716SQUARE.png" group-title="Bambini" tvg-chno="4776",duckTV
 https://jmp2.uk/stvp-ITBC4700001E6
 #EXTINF:-1 tvg-id="ITBD3200007SZ" tvg-name="DeAPlaneta Kids" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBD3200007SZ_20251028T011522SQUARE.png" group-title="Bambini" tvg-chno="4778",DeAPlaneta Kids
@@ -312,7 +310,7 @@ https://jmp2.uk/stvp-ITAJ3800010RX
 https://jmp2.uk/stvp-ITAJ3800002PN
 #EXTINF:-1 tvg-id="ITAJ380000343" tvg-name="Spongebob" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITAJ380000343_20260721T041201SQUARE.png" group-title="Bambini" tvg-chno="4834",Spongebob
 https://jmp2.uk/stvp-ITAJ380000343
-#EXTINF:-1 tvg-id="IT2600010E0" tvg-name="100% Natale - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT2600010E0_20261102T070712SQUARE.png" group-title="Film" tvg-chno="4852",100% Natale - Rakuten TV
+#EXTINF:-1 tvg-id="IT2600010E0" tvg-name="Family - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT2600010E0_20261102T070712SQUARE.png" group-title="Film" tvg-chno="4852",Family - Rakuten TV
 https://jmp2.uk/stvp-IT2600010E0
 #EXTINF:-1 tvg-id="ITBA33000238E" tvg-name="Cinema italiano" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBA33000238E_20260721T040306SQUARE.png" group-title="Film" tvg-chno="4868",Cinema italiano
 https://jmp2.uk/stvp-ITBA33000238E

@@ -262,7 +262,7 @@ https://jmp2.uk/stvp-AT44000011M
 https://jmp2.uk/stvp-AT700006W8
 #EXTINF:-1 tvg-id="AT4100004H9" tvg-name="Holiday Fireplace Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/AT4100004H9_20261201T055014.png" group-title="Entertainment" tvg-chno="4759",Holiday Fireplace Vibes
 https://jmp2.uk/stvp-AT4100004H9
-#EXTINF:-1 tvg-id="AT41000030J" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/AT41000030J_20261201T055007.png" group-title="Travel" tvg-chno="4760",Christmas Vibes
+#EXTINF:-1 tvg-id="AT41000030J" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/AT41000030J_20261201T055007.png" group-title="Entertainment" tvg-chno="4760",Christmas Vibes
 https://jmp2.uk/stvp-AT41000030J
 #EXTINF:-1 tvg-id="ATAJ0500413A" tvg-name="Deluxe Lounge HD" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATAJ0500413A_20260915T034813SQUARE.png" group-title="Musik & Ambient" tvg-chno="4761",Deluxe Lounge HD
 https://jmp2.uk/stvp-ATAJ0500413A
@@ -284,8 +284,6 @@ https://jmp2.uk/stvp-AT22000019A
 https://jmp2.uk/stvp-AT5000002QB
 #EXTINF:-1 tvg-id="AT400001GG" tvg-name="LooLoo Kids" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT400001GG_20250107T022142SQUARE.png" group-title="Kids" tvg-chno="4775",LooLoo Kids
 https://jmp2.uk/stvp-AT400001GG
-#EXTINF:-1 tvg-id="AT1900003VW" tvg-name="CAR CITY ADVENTURES" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT1900003VW_20250107T022043SQUARE.png" group-title="Kids" tvg-chno="4777",CAR CITY ADVENTURES
-https://jmp2.uk/stvp-AT1900003VW
 #EXTINF:-1 tvg-id="AT14000022I" tvg-name="StoryZoo & Friends" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT14000022I_20260811T045227SQUARE.png" group-title="Kids" tvg-chno="4779",StoryZoo & Friends
 https://jmp2.uk/stvp-AT14000022I
 #EXTINF:-1 tvg-id="ATAJ700005T3" tvg-name="SpongeBob Schwammkopf" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATAJ700005T3_20250107T021905SQUARE.png" group-title="Kids" tvg-chno="4803",SpongeBob Schwammkopf
@@ -300,7 +298,7 @@ https://jmp2.uk/stvp-ATAJ7000065Y
 https://jmp2.uk/stvp-ATAJ700004UZ
 #EXTINF:-1 tvg-id="ATAJ7000037N" tvg-name="Nickelodeon Toons" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATAJ7000037N_20250603T004823SQUARE.png" group-title="Kids" tvg-chno="4829",Nickelodeon Toons
 https://jmp2.uk/stvp-ATAJ7000037N
-#EXTINF:-1 tvg-id="AT2600007N2" tvg-name="100% Weihnachten - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT2600007N2_20261006T143931SQUARE.png" group-title="Filme" tvg-chno="4852",100% Weihnachten - Rakuten TV
+#EXTINF:-1 tvg-id="AT2600007N2" tvg-name="Family - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT2600007N2_20261006T143931SQUARE.png" group-title="Filme" tvg-chno="4852",Family - Rakuten TV
 https://jmp2.uk/stvp-AT2600007N2
 #EXTINF:-1 tvg-id="ATBA330002946" tvg-name="Moviedome Family" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA330002946_20250117T111941SQUARE.png" group-title="Filme" tvg-chno="4859",Moviedome Family
 https://jmp2.uk/stvp-ATBA330002946

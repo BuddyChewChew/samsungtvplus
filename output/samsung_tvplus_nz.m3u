@@ -1,6 +1,6 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_nz.xml.gz" x-tvg-url="https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_nz.xml.gz"
 #PLAYLIST:Samsung TV Plus (NZ)
-#EXTINF:-1 tvg-id="NZBD2800003HM" tvg-name="Christmas Movies [DRM]" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZBD2800003HM_20261117T052415SQUARE.png" group-title="Movies" tvg-chno="1000" drm="true" license-url="https://dchqnhmr21udm.cloudfront.net/drm/v3/license?service_id=NZBD2800003HM&drm-type=widevine",Christmas Movies [DRM]
+#EXTINF:-1 tvg-id="NZBD2800003HM" tvg-name="Movie Hub 2 [DRM]" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZBD2800003HM_20261117T052415SQUARE.png" group-title="Movies" tvg-chno="1000" drm="true" license-url="https://dchqnhmr21udm.cloudfront.net/drm/v3/license?service_id=NZBD2800003HM&drm-type=widevine",Movie Hub 2 [DRM]
 https://jmp2.uk/stvp-NZBD2800003HM
 #EXTINF:-1 tvg-id="NZ800008FX" tvg-name="CNA International" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZ800008FX_20261117T052404SQUARE.png" group-title="News & Opinion" tvg-chno="1001",CNA International
 https://jmp2.uk/stvp-NZ800008FX
@@ -298,7 +298,7 @@ https://jmp2.uk/stvp-NZ14000012W
 https://jmp2.uk/stvp-NZ1200009KF
 #EXTINF:-1 tvg-id="NZBC1700004XP" tvg-name="That's 80s" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZBC1700004XP_20260812T031921SQUARE.png" group-title="Music" tvg-chno="1605",That's 80s
 https://jmp2.uk/stvp-NZBC1700004XP
-#EXTINF:-1 tvg-id="NZBC170000336" tvg-name="That's Christmas" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZBC170000336_20260812T031911SQUARE.png" group-title="Music" tvg-chno="1606",That's Christmas
+#EXTINF:-1 tvg-id="NZBC170000336" tvg-name="That's 70s" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZBC170000336_20260812T031911SQUARE.png" group-title="Music" tvg-chno="1606",That's 70s
 https://jmp2.uk/stvp-NZBC170000336
 #EXTINF:-1 tvg-id="NZ12000080Y" tvg-name="Vevo 70s" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZ12000080Y_20260812T034203SQUARE.png" group-title="Music" tvg-chno="1607",Vevo 70s
 https://jmp2.uk/stvp-NZ12000080Y
@@ -344,8 +344,6 @@ https://jmp2.uk/stvp-NZ170001129
 https://jmp2.uk/stvp-NZ10000076A
 #EXTINF:-1 tvg-id="NZBD800004YH" tvg-name="PBS Kids" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZBD800004YH_20260812T031721SQUARE.png" group-title="Kids" tvg-chno="1663",PBS Kids
 https://jmp2.uk/stvp-NZBD800004YH
-#EXTINF:-1 tvg-id="NZ16000045S" tvg-name="Car City Adventures" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZ16000045S_20260812T031305SQUARE.png" group-title="Kids" tvg-chno="1664",Car City Adventures
-https://jmp2.uk/stvp-NZ16000045S
 #EXTINF:-1 tvg-id="NZ1600005YY" tvg-name="Super Mario" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZ1600005YY_20260812T034051SQUARE.png" group-title="Kids" tvg-chno="1666",Super Mario
 https://jmp2.uk/stvp-NZ1600005YY
 #EXTINF:-1 tvg-id="NZ10000059K" tvg-name="Sonic the Hedgehog" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZ10000059K_20260812T033916SQUARE.png" group-title="Kids" tvg-chno="1667",Sonic the Hedgehog
@@ -406,7 +404,7 @@ https://jmp2.uk/stvp-NZ1400009H5
 https://jmp2.uk/stvp-NZ1200006ZO
 #EXTINF:-1 tvg-id="NZBD38000037K" tvg-name="Fireplace Vibes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZBD38000037K_20260812T031415SQUARE.png" group-title="Ambient" tvg-chno="1915",Fireplace Vibes
 https://jmp2.uk/stvp-NZBD38000037K
-#EXTINF:-1 tvg-id="NZ39000014S" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/NZ39000014S_20261201T052151.png" group-title="Travel" tvg-chno="1916",Christmas Vibes
+#EXTINF:-1 tvg-id="NZ39000014S" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/NZ39000014S_20261201T052151.png" group-title="Entertainment" tvg-chno="1916",Christmas Vibes
 https://jmp2.uk/stvp-NZ39000014S
 #EXTINF:-1 tvg-id="NZ3900002V5" tvg-name="Holiday Fireplace Vibes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZ3900002V5_20261110T043751SQUARE.png" group-title="Ambient" tvg-chno="1917",Holiday Fireplace Vibes
 https://jmp2.uk/stvp-NZ3900002V5

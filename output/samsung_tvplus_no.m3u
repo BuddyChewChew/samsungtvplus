@@ -2,7 +2,7 @@
 #PLAYLIST:Samsung TV Plus (NO)
 #EXTINF:-1 tvg-id="NO2200003BI" tvg-name="ActionZone" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO2200003BI_20261110T044502SQUARE.png" group-title="Filmer" tvg-chno="4001",ActionZone
 https://jmp2.uk/stvp-NO2200003BI
-#EXTINF:-1 tvg-id="NO26000066H" tvg-name="100% Jul - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO26000066H_20261110T044456SQUARE.png" group-title="Filmer" tvg-chno="4002",100% Jul - Rakuten TV
+#EXTINF:-1 tvg-id="NO26000066H" tvg-name="Familie - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO26000066H_20261110T044456SQUARE.png" group-title="Filmer" tvg-chno="4002",Familie - Rakuten TV
 https://jmp2.uk/stvp-NO26000066H
 #EXTINF:-1 tvg-id="NO9000018M" tvg-name="Mr Bean Animated" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO9000018M_20261110T044524SQUARE.png" group-title="TV Series" tvg-chno="4003",Mr Bean Animated
 https://jmp2.uk/stvp-NO9000018M
@@ -20,8 +20,6 @@ https://jmp2.uk/stvp-NOBC1800008QE
 https://jmp2.uk/stvp-NOBD18000012J
 #EXTINF:-1 tvg-id="NOBD500004JB" tvg-name="Don't Tell the Bride" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NOBD500004JB_20250923T011816SQUARE.png" group-title="Reality" tvg-chno="4076",Don't Tell the Bride
 https://jmp2.uk/stvp-NOBD500004JB
-#EXTINF:-1 tvg-id="NO500005JI" tvg-name="Project Runway" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO500005JI_20260505T040211SQUARE.png" group-title="Reality" tvg-chno="4080",Project Runway
-https://jmp2.uk/stvp-NO500005JI
 #EXTINF:-1 tvg-id="NO500003L3" tvg-name="Escape to the Country" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO500003L3_20260707T053858SQUARE.png" group-title="Reality" tvg-chno="4082",Escape to the Country
 https://jmp2.uk/stvp-NO500003L3
 #EXTINF:-1 tvg-id="NO4200001IQ" tvg-name="Antiques Roadshow" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NO4200001IQ_20261201T054628.png" group-title="Underholdning" tvg-chno="4088",Antiques Roadshow
@@ -56,7 +54,7 @@ https://jmp2.uk/stvp-NOBD9000045D
 https://jmp2.uk/stvp-NO12000023V
 #EXTINF:-1 tvg-id="NO2100001U3" tvg-name="Rookie Blue" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO2100001U3_20260310T032129SQUARE.png" group-title="TV Series" tvg-chno="4235",Rookie Blue
 https://jmp2.uk/stvp-NO2100001U3
-#EXTINF:-1 tvg-id="NO3000076Q" tvg-name="Sony One FAVES [DRM]" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NO3000076Q_20260421T124141.png" group-title="Entertainment" tvg-chno="4236" drm="true" license-url="https://d180olzqm6iw12.cloudfront.net/drm/v3/license?service_id=NO3000076Q&drm-type=widevine",Sony One FAVES [DRM]
+#EXTINF:-1 tvg-id="NO3000076Q" tvg-name="Sony One FAVES [DRM]" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NO3000076Q_20260421T124141.png" group-title="Comedy" tvg-chno="4236" drm="true" license-url="https://d180olzqm6iw12.cloudfront.net/drm/v3/license?service_id=NO3000076Q&drm-type=widevine",Sony One FAVES [DRM]
 https://jmp2.uk/stvp-NO3000076Q
 #EXTINF:-1 tvg-id="NO18000013S" tvg-name="Real Emergency" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NO18000013S_20261208T062127.png" group-title="Documentary" tvg-chno="4237",Real Emergency
 https://jmp2.uk/stvp-NO18000013S
@@ -220,7 +218,7 @@ https://jmp2.uk/stvp-NO1200004IO
 https://jmp2.uk/stvp-NO7000058C
 #EXTINF:-1 tvg-id="NO41000021U" tvg-name="Holiday Fireplace Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NO41000021U_20261201T054647.png" group-title="Entertainment" tvg-chno="4759",Holiday Fireplace Vibes
 https://jmp2.uk/stvp-NO41000021U
-#EXTINF:-1 tvg-id="NO4100001J5" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NO4100001J5_20261201T054634.png" group-title="Travel" tvg-chno="4760",Christmas Vibes
+#EXTINF:-1 tvg-id="NO4100001J5" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NO4100001J5_20261201T054634.png" group-title="Entertainment" tvg-chno="4760",Christmas Vibes
 https://jmp2.uk/stvp-NO4100001J5
 #EXTINF:-1 tvg-id="NO2100005II" tvg-name="Cozy Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO2100005II_20260609T045032SQUARE.png" group-title="Musikk & Chill" tvg-chno="4763",Cozy Vibes
 https://jmp2.uk/stvp-NO2100005II

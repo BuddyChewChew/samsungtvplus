@@ -2,7 +2,7 @@
 #PLAYLIST:Samsung TV Plus (IE)
 #EXTINF:-1 tvg-id="IE4100002BW" tvg-name="Adventure Earth" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE4100002BW_20261110T044036SQUARE.png" group-title="Nature" tvg-chno="4001",Adventure Earth
 https://jmp2.uk/stvp-IE4100002BW
-#EXTINF:-1 tvg-id="IE2600004ST" tvg-name="100% Christmas - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE2600004ST_20261110T044031SQUARE.png" group-title="Movies" tvg-chno="4002",100% Christmas - Rakuten TV
+#EXTINF:-1 tvg-id="IE2600004ST" tvg-name="Family - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE2600004ST_20261110T044031SQUARE.png" group-title="Movies" tvg-chno="4002",Family - Rakuten TV
 https://jmp2.uk/stvp-IE2600004ST
 #EXTINF:-1 tvg-id="IE3200001T9" tvg-name="Autentic History" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE3200001T9_20261110T044043SQUARE.png" group-title="Documentaries" tvg-chno="4003",Autentic History
 https://jmp2.uk/stvp-IE3200001T9
@@ -10,8 +10,6 @@ https://jmp2.uk/stvp-IE3200001T9
 https://jmp2.uk/stvp-IE3500002VV
 #EXTINF:-1 tvg-id="IE2900001AO" tvg-name="Festive Hub" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE2900001AO_20261006T034211SQUARE.png" group-title="Entertainment" tvg-chno="4009",Festive Hub
 https://jmp2.uk/stvp-IE2900001AO
-#EXTINF:-1 tvg-id="IE28000021O" tvg-name="Project Runway" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE28000021O_20261026T042558SQUARE.png" group-title="Entertainment" tvg-chno="4062",Project Runway
-https://jmp2.uk/stvp-IE28000021O
 #EXTINF:-1 tvg-id="IE200009FU" tvg-name="America's Got Talent" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE200009FU_20260929T041814SQUARE.png" group-title="Entertainment" tvg-chno="4064",America's Got Talent
 https://jmp2.uk/stvp-IE200009FU
 #EXTINF:-1 tvg-id="IE200011ZQ" tvg-name="American Idol" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE200011ZQ_20260609T044114SQUARE.png" group-title="Entertainment" tvg-chno="4065",American Idol
@@ -88,7 +86,7 @@ https://jmp2.uk/stvp-IE1200002KN
 https://jmp2.uk/stvp-IE70000456
 #EXTINF:-1 tvg-id="IE4100005FO" tvg-name="Holiday Fireplace Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/IE4100005FO_20261201T053840.png" group-title="Entertainment" tvg-chno="4759",Holiday Fireplace Vibes
 https://jmp2.uk/stvp-IE4100005FO
-#EXTINF:-1 tvg-id="IE4100004YZ" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/IE4100004YZ_20261201T053818.png" group-title="Travel" tvg-chno="4760",Christmas Vibes
+#EXTINF:-1 tvg-id="IE4100004YZ" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/IE4100004YZ_20261201T053818.png" group-title="Entertainment" tvg-chno="4760",Christmas Vibes
 https://jmp2.uk/stvp-IE4100004YZ
 #EXTINF:-1 tvg-id="IE2100002JS" tvg-name="Cozy Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE2100002JS_20260609T045541SQUARE.png" group-title="Music & Ambient" tvg-chno="4763",Cozy Vibes
 https://jmp2.uk/stvp-IE2100002JS

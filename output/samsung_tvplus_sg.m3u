@@ -170,7 +170,7 @@ https://jmp2.uk/stvp-SG2600004WT
 https://jmp2.uk/stvp-SG4100008C4
 #EXTINF:-1 tvg-id="SG4100009VF" tvg-name="That's ROCK" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SG4100009VF_20260812T015630SQUARE.png" group-title="Music" tvg-chno="5231",That's ROCK
 https://jmp2.uk/stvp-SG4100009VF
-#EXTINF:-1 tvg-id="SG4100007TU" tvg-name="That's Christmas" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SG4100007TU_20260812T015619SQUARE.png" group-title="Music" tvg-chno="5232",That's Christmas
+#EXTINF:-1 tvg-id="SG4100007TU" tvg-name="That's 70s" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SG4100007TU_20260812T015619SQUARE.png" group-title="Music" tvg-chno="5232",That's 70s
 https://jmp2.uk/stvp-SG4100007TU
 #EXTINF:-1 tvg-id="SG4000005XQ" tvg-name="Trace Urban" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SG4000005XQ_20260812T015710SQUARE.png" group-title="Music" tvg-chno="5233",Trace Urban
 https://jmp2.uk/stvp-SG4000005XQ
@@ -198,5 +198,5 @@ https://jmp2.uk/stvp-SG1300003ZO
 https://jmp2.uk/stvp-SG3400002K9
 #EXTINF:-1 tvg-id="SG3400001SQ" tvg-name="Ocean Vibes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SG3400001SQ_20261006T043828SQUARE.png" group-title="Ambient" tvg-chno="5404",Ocean Vibes
 https://jmp2.uk/stvp-SG3400001SQ
-#EXTINF:-1 tvg-id="SG390000237" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/SG390000237_20261201T051722.png" group-title="Travel" tvg-chno="5411",Christmas Vibes
+#EXTINF:-1 tvg-id="SG390000237" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/SG390000237_20261201T051722.png" group-title="Entertainment" tvg-chno="5411",Christmas Vibes
 https://jmp2.uk/stvp-SG390000237

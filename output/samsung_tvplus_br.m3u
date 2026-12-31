@@ -1,7 +1,5 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_br.xml.gz" x-tvg-url="https://raw.githubusercontent.com/BuddyChewChew/samsungtvplus/main/output/samsung_tvplus_br.xml.gz"
 #PLAYLIST:Samsung TV Plus (BR)
-#EXTINF:-1 tvg-id="BR3800004JP" tvg-name="Cine Pipoca de Natal [DRM]" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR3800004JP_20261102T074336SQUARE.png" group-title="Filmes" tvg-chno="2000" drm="true" license-url="https://d282c6vhfx7vqz.cloudfront.net/drm/v3/license?service_id=BR3800004JP&drm-type=widevine",Cine Pipoca de Natal [DRM]
-https://jmp2.uk/stvp-BR3800004JP
 #EXTINF:-1 tvg-id="BR3100001V1" tvg-name="Todo Mundo Odeia o Chris [DRM]" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR3100001V1_20261117T051842SQUARE.png" group-title="Séries" tvg-chno="2001" drm="true" license-url="https://d282c6vhfx7vqz.cloudfront.net/drm/v3/license?service_id=BR3100001V1&drm-type=widevine",Todo Mundo Odeia o Chris [DRM]
 https://jmp2.uk/stvp-BR3100001V1
 #EXTINF:-1 tvg-id="BR800001V6" tvg-name="Breaking Bad [DRM]" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR800001V6_20261117T051806SQUARE.png" group-title="Séries" tvg-chno="2002" drm="true" license-url="https://d282c6vhfx7vqz.cloudfront.net/drm/v3/license?service_id=BR800001V6&drm-type=widevine",Breaking Bad [DRM]
@@ -108,9 +106,7 @@ https://jmp2.uk/stvp-BR1300003S3
 https://jmp2.uk/stvp-BR3300001KQ
 #EXTINF:-1 tvg-id="BRBA3800051PV" tvg-name="Stingray Naturescape" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BRBA3800051PV_20260128T010038SQUARE.png" group-title="Ambiente" tvg-chno="2200",Stingray Naturescape
 https://jmp2.uk/stvp-BRBA3800051PV
-#EXTINF:-1 tvg-id="BR4700001PS" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/BR4700001PS_20261201T052336.png" group-title="Travel" tvg-chno="2201",Christmas Vibes
-https://jmp2.uk/stvp-BR4700001PS
-#EXTINF:-1 tvg-id="BR4400003J1" tvg-name="Space Live" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/BR4400003J1_20261201T052408.png" group-title="Documentary" tvg-chno="2214",Space Live
+#EXTINF:-1 tvg-id="BR4400003J1" tvg-name="Space Live" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/BR4400003J1_20261201T052408.png" group-title="Entertainment" tvg-chno="2214",Space Live
 https://jmp2.uk/stvp-BR4400003J1
 #EXTINF:-1 tvg-id="BRBA3800056HW" tvg-name="Love Nature" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BRBA3800056HW_20260513T005450SQUARE.png" group-title="Natureza" tvg-chno="2215",Love Nature
 https://jmp2.uk/stvp-BRBA3800056HW
@@ -126,8 +122,6 @@ https://jmp2.uk/stvp-BRBD1700017GB
 https://jmp2.uk/stvp-BRBD11000070N
 #EXTINF:-1 tvg-id="BR300030QT" tvg-name="O Reino Infantil" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR300030QT_20260128T005741SQUARE.png" group-title="Infantil" tvg-chno="2245",O Reino Infantil
 https://jmp2.uk/stvp-BR300030QT
-#EXTINF:-1 tvg-id="BR300002RF" tvg-name="Car City Adventures" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR300002RF_20260128T005717SQUARE.png" group-title="Infantil" tvg-chno="2248",Car City Adventures
-https://jmp2.uk/stvp-BR300002RF
 #EXTINF:-1 tvg-id="BRBB410000100" tvg-name="Toon Goggles" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BRBB410000100_20260128T005807SQUARE.png" group-title="Infantil" tvg-chno="2249",Toon Goggles
 https://jmp2.uk/stvp-BRBB410000100
 #EXTINF:-1 tvg-id="BR3000294T" tvg-name="Moranguinho" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR3000294T_20260128T005738SQUARE.png" group-title="Infantil" tvg-chno="2251",Moranguinho
@@ -168,8 +162,6 @@ https://jmp2.uk/stvp-BR4100003V0
 https://jmp2.uk/stvp-BRBD1100008DC
 #EXTINF:-1 tvg-id="BR30000438" tvg-name="DiaTV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR30000438_20260128T010319SQUARE.png" group-title="Cultura Pop" tvg-chno="2299",DiaTV
 https://jmp2.uk/stvp-BR30000438
-#EXTINF:-1 tvg-id="BR49000016S" tvg-name="Link TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR49000016S_20260422T010008SQUARE.png" group-title="Cultura Pop" tvg-chno="2300",Link TV
-https://jmp2.uk/stvp-BR49000016S
 #EXTINF:-1 tvg-id="BR300023AN" tvg-name="Caras+" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR300023AN_20260610T005137SQUARE.png" group-title="Cultura Pop" tvg-chno="2301",Caras+
 https://jmp2.uk/stvp-BR300023AN
 #EXTINF:-1 tvg-id="BR4500001BX" tvg-name="Letterman TV [DRM]" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR4500001BX_20261020T053224SQUARE.png" group-title="Cultura Pop" tvg-chno="2304" drm="true" license-url="https://d282c6vhfx7vqz.cloudfront.net/drm/v3/license?service_id=BR4500001BX&drm-type=widevine",Letterman TV [DRM]

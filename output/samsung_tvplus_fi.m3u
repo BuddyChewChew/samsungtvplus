@@ -2,7 +2,7 @@
 #PLAYLIST:Samsung TV Plus (FI)
 #EXTINF:-1 tvg-id="FIBD4700002XP" tvg-name="MagellanTV Wildest" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FIBD4700002XP_20261110T043656SQUARE.png" group-title="Dokumentteja" tvg-chno="4001",MagellanTV Wildest
 https://jmp2.uk/stvp-FIBD4700002XP
-#EXTINF:-1 tvg-id="FI2700007SW" tvg-name="100% Joulu - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI2700007SW_20261110T043619SQUARE.png" group-title="Elokuvat" tvg-chno="4002",100% Joulu - Rakuten TV
+#EXTINF:-1 tvg-id="FI2700007SW" tvg-name="Perhe - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI2700007SW_20261110T043619SQUARE.png" group-title="Elokuvat" tvg-chno="4002",Perhe - Rakuten TV
 https://jmp2.uk/stvp-FI2700007SW
 #EXTINF:-1 tvg-id="FIBB600013WE" tvg-name="History Hit" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FIBB600013WE_20261110T043641SQUARE.png" group-title="Dokumentteja" tvg-chno="4003",History Hit
 https://jmp2.uk/stvp-FIBB600013WE
@@ -18,8 +18,6 @@ https://jmp2.uk/stvp-FI1600001ZD
 https://jmp2.uk/stvp-FIBD1400003AR
 #EXTINF:-1 tvg-id="FIBD500004ZT" tvg-name="Don't Tell the Bride" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FIBD500004ZT_20250114T072912SQUARE.png" group-title="Reality" tvg-chno="4076",Don't Tell the Bride
 https://jmp2.uk/stvp-FIBD500004ZT
-#EXTINF:-1 tvg-id="FI500003FI" tvg-name="Project Runway" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI500003FI_20250513T005511SQUARE.png" group-title="Reality" tvg-chno="4080",Project Runway
-https://jmp2.uk/stvp-FI500003FI
 #EXTINF:-1 tvg-id="FI500002YS" tvg-name="Escape to the Country" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI500002YS_20250513T005505SQUARE.png" group-title="Lifestyle" tvg-chno="4082",Escape to the Country
 https://jmp2.uk/stvp-FI500002YS
 #EXTINF:-1 tvg-id="FIBD10000026N" tvg-name="Robot Wars by Mech+" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FIBD10000026N_20250114T073040SQUARE.png" group-title="Viihde" tvg-chno="4110",Robot Wars by Mech+
@@ -168,7 +166,7 @@ https://jmp2.uk/stvp-FI1200004E1
 https://jmp2.uk/stvp-FI700005KA
 #EXTINF:-1 tvg-id="FI4100003KF" tvg-name="Holiday Fireplace Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/FI4100003KF_20261201T053034.png" group-title="Entertainment" tvg-chno="4759",Holiday Fireplace Vibes
 https://jmp2.uk/stvp-FI4100003KF
-#EXTINF:-1 tvg-id="FI41000022Q" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/FI41000022Q_20261201T053002.png" group-title="Travel" tvg-chno="4760",Christmas Vibes
+#EXTINF:-1 tvg-id="FI41000022Q" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/FI41000022Q_20261201T053002.png" group-title="Entertainment" tvg-chno="4760",Christmas Vibes
 https://jmp2.uk/stvp-FI41000022Q
 #EXTINF:-1 tvg-id="FI2100005T5" tvg-name="Cozy Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI2100005T5_20260609T043123SQUARE.png" group-title="Musiikki & Chill" tvg-chno="4763",Cozy Vibes
 https://jmp2.uk/stvp-FI2100005T5

@@ -148,7 +148,7 @@ https://jmp2.uk/stvp-BE700005FJ
 https://jmp2.uk/stvp-BEBB7000096R
 #EXTINF:-1 tvg-id="BE4100005XD" tvg-name="Holiday Fireplace Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/BE4100005XD_20261201T052257.png" group-title="Entertainment" tvg-chno="4759",Holiday Fireplace Vibes
 https://jmp2.uk/stvp-BE4100005XD
-#EXTINF:-1 tvg-id="BE4100004GO" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/BE4100004GO_20261201T052233.png" group-title="Travel" tvg-chno="4760",Christmas Vibes
+#EXTINF:-1 tvg-id="BE4100004GO" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/BE4100004GO_20261201T052233.png" group-title="Entertainment" tvg-chno="4760",Christmas Vibes
 https://jmp2.uk/stvp-BE4100004GO
 #EXTINF:-1 tvg-id="BE2000010TE" tvg-name="Cozy Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE2000010TE_20260609T041925SQUARE.png" group-title="Musique et ambiance" tvg-chno="4763",Cozy Vibes
 https://jmp2.uk/stvp-BE2000010TE
@@ -166,8 +166,6 @@ https://jmp2.uk/stvp-BE2000012VZ
 https://jmp2.uk/stvp-BE22000015D
 #EXTINF:-1 tvg-id="BEBD410000296" tvg-name="Moji TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BEBD410000296_20250114T115629SQUARE.png" group-title="Jeunesse" tvg-chno="4775",Moji TV
 https://jmp2.uk/stvp-BEBD410000296
-#EXTINF:-1 tvg-id="BE2000003AV" tvg-name="CAR CITY ADVENTURES" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE2000003AV_20250114T115609SQUARE.png" group-title="Jeunesse" tvg-chno="4777",CAR CITY ADVENTURES
-https://jmp2.uk/stvp-BE2000003AV
 #EXTINF:-1 tvg-id="BE2000009GX" tvg-name="Pocoyo" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE2000009GX_20261026T041625SQUARE.png" group-title="Jeunesse" tvg-chno="4781",Pocoyo
 https://jmp2.uk/stvp-BE2000009GX
 #EXTINF:-1 tvg-id="BEBD900001AH" tvg-name="duckTV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BEBD900001AH_20250114T115658SQUARE.png" group-title="Jeunesse" tvg-chno="4783",duckTV
