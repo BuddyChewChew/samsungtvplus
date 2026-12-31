@@ -79,6 +79,7 @@ def generate_m3u(
     channels: dict,
     epg_filename: str,
     playlist_name: str = "Samsung TV Plus",
+    sort_by_region: bool = False,
 ) -> str:
     """Generate M3U content with EPG URL in the header."""
     epg_url = f"{RAW_BASE}/{epg_filename}"
@@ -87,14 +88,22 @@ def generate_m3u(
         f'#PLAYLIST:{playlist_name}',
     ]
 
-    if SORT_BY == "name":
-        sorted_channels = sorted(
-            channels.items(), key=lambda x: x[1]["name"].strip().lower()
-        )
-    else:
-        sorted_channels = sorted(
-            channels.items(), key=lambda x: x[1].get("chno", 999999)
-        )
+    def sort_key(item):
+        channel_id, channel = item
+        if sort_by_region:
+            # Primary: region (stored in "group"), secondary: original SORT_BY
+            region_key = channel.get("group", "").lower()
+            if SORT_BY == "name":
+                return (region_key, channel["name"].strip().lower())
+            else:
+                return (region_key, channel.get("chno", 999999))
+        else:
+            if SORT_BY == "name":
+                return channel["name"].strip().lower()
+            else:
+                return channel.get("chno", 999999)
+
+    sorted_channels = sorted(channels.items(), key=sort_key)
 
     current_chno = START_CHNO
 
@@ -102,10 +111,13 @@ def generate_m3u(
         if channel.get("license_url") and not INCLUDE_DRM:
             continue
 
+        # Use original channel ID for tvg-id / playback URL when present
+        orig_id = channel.get("_original_id", channel_id)
+
         name = channel["name"]
         logo = channel.get("logo", "")
         group = channel.get("group", "")
-        url = PLAYBACK_URL.format(slug=data["slug"].format(id=channel_id))
+        url = PLAYBACK_URL.format(slug=data["slug"].format(id=orig_id))
 
         if channel.get("license_url"):
             name = f"{name} [DRM]"
@@ -117,7 +129,7 @@ def generate_m3u(
             current_chno += 1
 
         extinf = (
-            f'#EXTINF:-1 tvg-id="{channel_id}" '
+            f'#EXTINF:-1 tvg-id="{orig_id}" '
             f'tvg-name="{name}" '
             f'tvg-logo="{logo}" '
             f'group-title="{group}" '
@@ -235,11 +247,27 @@ def main() -> None:
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
     # ------------------------------------------------------------------
-    # 1. Combined "all" playlist + EPG
+    # 1. Combined "all" playlist + EPG  (sorted & grouped by region)
     # ------------------------------------------------------------------
     if also_generate_all or regions_cfg == ["all"]:
         print("\n--- Generating combined (all) ---")
-        all_channels = filter_channels(data, ["all"], groups)
+
+        # Build channels tagged by region so we can sort/group by region
+        all_channels = {}
+        groups_lower = {g.lower() for g in groups} if groups else None
+
+        for region in available_regions:
+            region_channels = data["regions"][region].get("channels", {})
+            for cid, ch in region_channels.items():
+                if groups_lower and ch.get("group", "").lower() not in groups_lower:
+                    continue
+                # Unique key in case the same ID appears in multiple regions
+                unique_key = f"{cid}-{region}"
+                ch_copy = dict(ch)
+                ch_copy["group"] = region.upper()          # group-title = region
+                ch_copy["_original_id"] = cid              # keep real ID for URLs / tvg-id
+                all_channels[unique_key] = ch_copy
+
         print(f"Channels: {len(all_channels)}")
 
         epg_all = get_epg_data("all")
@@ -251,12 +279,13 @@ def main() -> None:
             all_channels,
             epg_filename=epg_all_name,
             playlist_name="Samsung TV Plus (All)",
+            sort_by_region=True,          # <-- sort by region
         )
         save_text(m3u_all, OUTPUT_DIR / "samsung_tvplus_all.m3u")
         channel_counts["all"] = len(all_channels)
 
     # ------------------------------------------------------------------
-    # 2. Per-region playlists + EPGs
+    # 2. Per-region playlists + EPGs  (unchanged)
     # ------------------------------------------------------------------
     if GENERATE_REGIONS:
         for region in sorted(target_regions):
