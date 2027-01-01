@@ -212,7 +212,7 @@ https://jmp2.uk/stvp-DK1200004GM
 https://jmp2.uk/stvp-DK7000120E
 #EXTINF:-1 tvg-id="DK4100002NM" tvg-name="Holiday Fireplace Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/DK4100002NM_20261201T052627.png" group-title="Entertainment" tvg-chno="4759",Holiday Fireplace Vibes
 https://jmp2.uk/stvp-DK4100002NM
-#EXTINF:-1 tvg-id="DK41000016W" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/DK41000016W_20261201T052614.png" group-title="Entertainment" tvg-chno="4760",Christmas Vibes
+#EXTINF:-1 tvg-id="DK41000016W" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/DK41000016W_20261201T052614.png" group-title="Travel" tvg-chno="4760",Christmas Vibes
 https://jmp2.uk/stvp-DK41000016W
 #EXTINF:-1 tvg-id="DK210000663" tvg-name="Cozy Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK210000663_20260609T042647SQUARE.png" group-title="Musik & Chill" tvg-chno="4763",Cozy Vibes
 https://jmp2.uk/stvp-DK210000663
@@ -264,7 +264,7 @@ https://jmp2.uk/stvp-DK2600001VV
 https://jmp2.uk/stvp-DK5000055Z
 #EXTINF:-1 tvg-id="DKBD2700002XS" tvg-name="Sparkle Movies" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DKBD2700002XS_20251013T053353SQUARE.png" group-title="Film" tvg-chno="4892",Sparkle Movies
 https://jmp2.uk/stvp-DKBD2700002XS
-#EXTINF:-1 tvg-id="DK300004U0" tvg-name="Sony One Comedy HITS [DRM]" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/DK300004U0_20261201T052633.png" group-title="Entertainment" tvg-chno="4905" drm="true" license-url="https://d180olzqm6iw12.cloudfront.net/drm/v3/license?service_id=DK300004U0&drm-type=widevine",Sony One Comedy HITS [DRM]
+#EXTINF:-1 tvg-id="DK300004U0" tvg-name="Sony One Comedy HITS [DRM]" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/DK300004U0_20261201T052633.png" group-title="Comedy" tvg-chno="4905" drm="true" license-url="https://d180olzqm6iw12.cloudfront.net/drm/v3/license?service_id=DK300004U0&drm-type=widevine",Sony One Comedy HITS [DRM]
 https://jmp2.uk/stvp-DK300004U0
 #EXTINF:-1 tvg-id="DKBC1800007MM" tvg-name="Pluto TV Humor" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DKBC1800007MM_20250114T115833SQUARE.png" group-title="Film" tvg-chno="4907",Pluto TV Humor
 https://jmp2.uk/stvp-DKBC1800007MM

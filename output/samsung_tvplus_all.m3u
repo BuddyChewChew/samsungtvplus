@@ -5086,6 +5086,8 @@ https://jmp2.uk/stvp-INBD2500016OR
 https://jmp2.uk/stvp-INBD2500013ID
 #EXTINF:-1 tvg-id="INBD25000148M" tvg-name="News18 Tamil Nadu" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBD25000148M_20260623T015502SQUARE.png" group-title="IN" tvg-chno="1534",News18 Tamil Nadu
 https://jmp2.uk/stvp-INBD25000148M
+#EXTINF:-1 tvg-id="IN3900003LA" tvg-name="Malai Murasu Seithikal" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3900003LA_20260623T015237SQUARE.png" group-title="IN" tvg-chno="1537",Malai Murasu Seithikal
+https://jmp2.uk/stvp-IN3900003LA
 #EXTINF:-1 tvg-id="IN40000048N" tvg-name="TV9 Telugu" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN40000048N_20260623T015744SQUARE.png" group-title="IN" tvg-chno="1543",TV9 Telugu
 https://jmp2.uk/stvp-IN40000048N
 #EXTINF:-1 tvg-id="IN4900001AQ" tvg-name="ETV News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4900001AQ_20260623T014831SQUARE.png" group-title="IN" tvg-chno="1546",ETV News
@@ -5666,7 +5668,7 @@ https://jmp2.uk/stvp-ITBC11000050E
 https://jmp2.uk/stvp-KRBD2400001XD
 #EXTINF:-1 tvg-id="KRBD1400001ED" tvg-name="연합뉴스TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBD1400001ED_20260422T014054SQUARE.png" group-title="KR" tvg-chno="502",연합뉴스TV
 https://jmp2.uk/stvp-KRBD1400001ED
-#EXTINF:-1 tvg-id="KR1300003KW" tvg-name="Samsung Television Network [DRM]" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR1300003KW_20260915T035354SQUARE.png" group-title="KR" tvg-chno="504" drm="true" license-url="https://dchqnhmr21udm.cloudfront.net/drm/v3/license?drm-type=widevine",Samsung Television Network [DRM]
+#EXTINF:-1 tvg-id="KR1300003KW" tvg-name="Samsung Television Network" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR1300003KW_20260915T035354SQUARE.png" group-title="KR" tvg-chno="504",Samsung Television Network
 https://jmp2.uk/stvp-KR1300003KW
 #EXTINF:-1 tvg-id="KR3800001FI" tvg-name="숏폼 드라마" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/KR3800001FI_20261203T011730.png" group-title="KR" tvg-chno="505",숏폼 드라마
 https://jmp2.uk/stvp-KR3800001FI

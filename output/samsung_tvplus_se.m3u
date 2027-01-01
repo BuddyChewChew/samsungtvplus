@@ -254,7 +254,7 @@ https://jmp2.uk/stvp-SE1200003M8
 https://jmp2.uk/stvp-SE700009RN
 #EXTINF:-1 tvg-id="SE4100003FD" tvg-name="Holiday Fireplace Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/SE4100003FD_20261201T054954.png" group-title="Entertainment" tvg-chno="4759",Holiday Fireplace Vibes
 https://jmp2.uk/stvp-SE4100003FD
-#EXTINF:-1 tvg-id="SE4100002XO" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/SE4100002XO_20261201T054941.png" group-title="Entertainment" tvg-chno="4760",Christmas Vibes
+#EXTINF:-1 tvg-id="SE4100002XO" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/SE4100002XO_20261201T054941.png" group-title="Travel" tvg-chno="4760",Christmas Vibes
 https://jmp2.uk/stvp-SE4100002XO
 #EXTINF:-1 tvg-id="SEBB700001Y4" tvg-name="Deluxe Lounge HD" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SEBB700001Y4_20260915T042329SQUARE.png" group-title="Musik & Chill" tvg-chno="4761",Deluxe Lounge HD
 https://jmp2.uk/stvp-SEBB700001Y4
@@ -306,7 +306,7 @@ https://jmp2.uk/stvp-SE2600008H5
 https://jmp2.uk/stvp-SE2600006N1
 #EXTINF:-1 tvg-id="SEBD3100001MW" tvg-name="Sparkle Movies" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SEBD3100001MW_20250114T074138SQUARE.png" group-title="Filmer" tvg-chno="4892",Sparkle Movies
 https://jmp2.uk/stvp-SEBD3100001MW
-#EXTINF:-1 tvg-id="SE3000044R" tvg-name="Sony One Comedy HITS [DRM]" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/SE3000044R_20261201T055000.png" group-title="Entertainment" tvg-chno="4905" drm="true" license-url="https://d180olzqm6iw12.cloudfront.net/drm/v3/license?service_id=SE3000044R&drm-type=widevine",Sony One Comedy HITS [DRM]
+#EXTINF:-1 tvg-id="SE3000044R" tvg-name="Sony One Comedy HITS [DRM]" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/SE3000044R_20261201T055000.png" group-title="Comedy" tvg-chno="4905" drm="true" license-url="https://d180olzqm6iw12.cloudfront.net/drm/v3/license?service_id=SE3000044R&drm-type=widevine",Sony One Comedy HITS [DRM]
 https://jmp2.uk/stvp-SE3000044R
 #EXTINF:-1 tvg-id="SEBC16000099B" tvg-name="Pluto TV Komedi" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SEBC16000099B_20250114T074119SQUARE.png" group-title="Filmer" tvg-chno="4907",Pluto TV Komedi
 https://jmp2.uk/stvp-SEBC16000099B

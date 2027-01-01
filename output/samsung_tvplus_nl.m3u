@@ -288,7 +288,7 @@ https://jmp2.uk/stvp-NL4700001BX
 https://jmp2.uk/stvp-NLBD4100005DJ
 #EXTINF:-1 tvg-id="NL41000042F" tvg-name="Holiday Fireplace Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NL41000042F_20261201T054419.png" group-title="Entertainment" tvg-chno="4759",Holiday Fireplace Vibes
 https://jmp2.uk/stvp-NL41000042F
-#EXTINF:-1 tvg-id="NL4100003LQ" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NL4100003LQ_20261201T054400.png" group-title="Entertainment" tvg-chno="4760",Christmas Vibes
+#EXTINF:-1 tvg-id="NL4100003LQ" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NL4100003LQ_20261201T054400.png" group-title="Travel" tvg-chno="4760",Christmas Vibes
 https://jmp2.uk/stvp-NL4100003LQ
 #EXTINF:-1 tvg-id="NLBB700001FT" tvg-name="Deluxe Lounge HD" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBB700001FT_20260915T042042SQUARE.png" group-title="Muziek & Ambient" tvg-chno="4761",Deluxe Lounge HD
 https://jmp2.uk/stvp-NLBB700001FT
@@ -352,7 +352,7 @@ https://jmp2.uk/stvp-NL19000092P
 https://jmp2.uk/stvp-NLBC1100004RX
 #EXTINF:-1 tvg-id="NLBD2300001K7" tvg-name="Action Hollywood Movies" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBD2300001K7_20250114T081050SQUARE.png" group-title="Films" tvg-chno="4995",Action Hollywood Movies
 https://jmp2.uk/stvp-NLBD2300001K7
-#EXTINF:-1 tvg-id="NL3600003CQ" tvg-name="Sony One Actie Hits [DRM]" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NL3600003CQ_20260528T053048.png" group-title="Entertainment" tvg-chno="4996" drm="true" license-url="https://d180olzqm6iw12.cloudfront.net/drm/v3/license?service_id=NL3600003CQ&drm-type=widevine",Sony One Actie Hits [DRM]
+#EXTINF:-1 tvg-id="NL3600003CQ" tvg-name="Sony One Actie Hits [DRM]" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NL3600003CQ_20260528T053048.png" group-title="Comedy" tvg-chno="4996" drm="true" license-url="https://d180olzqm6iw12.cloudfront.net/drm/v3/license?service_id=NL3600003CQ&drm-type=widevine",Sony One Actie Hits [DRM]
 https://jmp2.uk/stvp-NL3600003CQ
 #EXTINF:-1 tvg-id="NL36000018Q" tvg-name="Youlook Film Hits Action" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL36000018Q_20260707T053600SQUARE.png" group-title="Films" tvg-chno="4998",Youlook Film Hits Action
 https://jmp2.uk/stvp-NL36000018Q
