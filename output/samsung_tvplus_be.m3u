@@ -144,11 +144,9 @@ https://jmp2.uk/stvp-BE2500001VD
 https://jmp2.uk/stvp-BE12000013X
 #EXTINF:-1 tvg-id="BE700005FJ" tvg-name="ELEVN" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE700005FJ_20260707T052802SQUARE.png" group-title="Musique et ambiance" tvg-chno="4747",ELEVN
 https://jmp2.uk/stvp-BE700005FJ
-#EXTINF:-1 tvg-id="BEBB7000096R" tvg-name="Qwest TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BEBB7000096R_20250114T115511SQUARE.png" group-title="Musique et ambiance" tvg-chno="4748",Qwest TV
-https://jmp2.uk/stvp-BEBB7000096R
 #EXTINF:-1 tvg-id="BE4100005XD" tvg-name="Holiday Fireplace Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/BE4100005XD_20261201T052257.png" group-title="Entertainment" tvg-chno="4759",Holiday Fireplace Vibes
 https://jmp2.uk/stvp-BE4100005XD
-#EXTINF:-1 tvg-id="BE4100004GO" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/BE4100004GO_20261201T052233.png" group-title="Travel" tvg-chno="4760",Christmas Vibes
+#EXTINF:-1 tvg-id="BE4100004GO" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/BE4100004GO_20261201T052233.png" group-title="Entertainment" tvg-chno="4760",Christmas Vibes
 https://jmp2.uk/stvp-BE4100004GO
 #EXTINF:-1 tvg-id="BE2000010TE" tvg-name="Cozy Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE2000010TE_20260609T041925SQUARE.png" group-title="Musique et ambiance" tvg-chno="4763",Cozy Vibes
 https://jmp2.uk/stvp-BE2000010TE
@@ -180,8 +178,6 @@ https://jmp2.uk/stvp-BEBD18000013D
 https://jmp2.uk/stvp-BEBD3600001JH
 #EXTINF:-1 tvg-id="BE29000011W" tvg-name="Youlook Film Hits" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE29000011W_20251013T053248SQUARE.png" group-title="Cinéma" tvg-chno="4875",Youlook Film Hits
 https://jmp2.uk/stvp-BE29000011W
-#EXTINF:-1 tvg-id="BEBB700003YE" tvg-name="MyTime Movie Network" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BEBB700003YE_20250114T115506SQUARE.png" group-title="Cinéma" tvg-chno="4876",MyTime Movie Network
-https://jmp2.uk/stvp-BEBB700003YE
 #EXTINF:-1 tvg-id="BE3600001Q2" tvg-name="Youlook Film Hits Action" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE3600001Q2_20260210T035559SQUARE.png" group-title="Cinéma" tvg-chno="4877",Youlook Film Hits Action
 https://jmp2.uk/stvp-BE3600001Q2
 #EXTINF:-1 tvg-id="BE1900005SU" tvg-name="HY Star Movies" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE1900005SU_20261013T052637SQUARE.png" group-title="Cinéma" tvg-chno="4882",HY Star Movies

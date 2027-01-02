@@ -6,7 +6,7 @@ https://jmp2.uk/stvp-KRBD2400001XD
 https://jmp2.uk/stvp-KRBD1400001ED
 #EXTINF:-1 tvg-id="KR1300003KW" tvg-name="Samsung Television Network" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR1300003KW_20260915T035354SQUARE.png" group-title="실시간" tvg-chno="504",Samsung Television Network
 https://jmp2.uk/stvp-KR1300003KW
-#EXTINF:-1 tvg-id="KR3800001FI" tvg-name="숏폼 드라마" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/KR3800001FI_20261203T011730.png" group-title="Action" tvg-chno="505",숏폼 드라마
+#EXTINF:-1 tvg-id="KR3800001FI" tvg-name="숏폼 드라마" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/KR3800001FI_20261203T011730.png" group-title="Romance" tvg-chno="505",숏폼 드라마
 https://jmp2.uk/stvp-KR3800001FI
 #EXTINF:-1 tvg-id="KRBC200002I0" tvg-name="MBC 나혼자산다" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBC200002I0_20261006T042849SQUARE.png" group-title="예능" tvg-chno="505",MBC 나혼자산다
 https://jmp2.uk/stvp-KRBC200002I0
@@ -14,7 +14,7 @@ https://jmp2.uk/stvp-KRBC200002I0
 https://jmp2.uk/stvp-KR700006WZ
 #EXTINF:-1 tvg-id="KR4600014LF" tvg-name="Holiday Fireplace Vibes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/KR4600014LF_20261208T045905.png" group-title="Entertainment" tvg-chno="506",Holiday Fireplace Vibes
 https://jmp2.uk/stvp-KR4600014LF
-#EXTINF:-1 tvg-id="KR4600013AW" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/KR4600013AW_20261208T045853.png" group-title="Travel" tvg-chno="507",Christmas Vibes
+#EXTINF:-1 tvg-id="KR4600013AW" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/KR4600013AW_20261208T045853.png" group-title="Entertainment" tvg-chno="507",Christmas Vibes
 https://jmp2.uk/stvp-KR4600013AW
 #EXTINF:-1 tvg-id="KRBC4100001LY" tvg-name="채널A 나만 믿고 따라와 도시어부" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBC4100001LY_20261006T043043SQUARE.png" group-title="예능" tvg-chno="507",채널A 나만 믿고 따라와 도시어부
 https://jmp2.uk/stvp-KRBC4100001LY
@@ -308,5 +308,5 @@ https://jmp2.uk/stvp-KR39000030H
 https://jmp2.uk/stvp-KR260000274
 #EXTINF:-1 tvg-id="KR44000010Y" tvg-name="스크린골프존" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR44000010Y_20260422T014046SQUARE.png" group-title="스포츠" tvg-chno="822",스크린골프존
 https://jmp2.uk/stvp-KR44000010Y
-#EXTINF:-1 tvg-id="KR1900001KQ" tvg-name="Samsung Television Network [DRM]" tvg-logo="" group-title="Medical" tvg-chno="1" drm="true" license-url="https://dchqnhmr21udm.cloudfront.net/drm/v3/license?service_id=KR1900001KQ&drm-type=widevine",Samsung Television Network [DRM]
+#EXTINF:-1 tvg-id="KR1900001KQ" tvg-name="Samsung Television Network [DRM]" tvg-logo="" group-title="Entertainment" tvg-chno="1" drm="true" license-url="https://dchqnhmr21udm.cloudfront.net/drm/v3/license?service_id=KR1900001KQ&drm-type=widevine",Samsung Television Network [DRM]
 https://jmp2.uk/stvp-KR1900001KQ

@@ -100,11 +100,9 @@ https://jmp2.uk/stvp-LU2400001XG
 https://jmp2.uk/stvp-LU12000011C
 #EXTINF:-1 tvg-id="LU7000016R" tvg-name="ELEVN" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU7000016R_20260707T053020SQUARE.png" group-title="Musique et ambiance" tvg-chno="4747",ELEVN
 https://jmp2.uk/stvp-LU7000016R
-#EXTINF:-1 tvg-id="LUBB700009NS" tvg-name="Qwest TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LUBB700009NS_20250107T022322SQUARE.png" group-title="Musique et ambiance" tvg-chno="4748",Qwest TV
-https://jmp2.uk/stvp-LUBB700009NS
 #EXTINF:-1 tvg-id="LU4100004NB" tvg-name="Holiday Fireplace Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/LU4100004NB_20261201T054139.png" group-title="Entertainment" tvg-chno="4759",Holiday Fireplace Vibes
 https://jmp2.uk/stvp-LU4100004NB
-#EXTINF:-1 tvg-id="LU4100003BI" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/LU4100003BI_20261201T054120.png" group-title="Travel" tvg-chno="4760",Christmas Vibes
+#EXTINF:-1 tvg-id="LU4100003BI" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/LU4100003BI_20261201T054120.png" group-title="Entertainment" tvg-chno="4760",Christmas Vibes
 https://jmp2.uk/stvp-LU4100003BI
 #EXTINF:-1 tvg-id="LU21000018F" tvg-name="Cozy Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU21000018F_20260609T044459SQUARE.png" group-title="Musique et ambiance" tvg-chno="4763",Cozy Vibes
 https://jmp2.uk/stvp-LU21000018F
@@ -128,8 +126,6 @@ https://jmp2.uk/stvp-LUBB70000731
 https://jmp2.uk/stvp-LU2600002M8
 #EXTINF:-1 tvg-id="LUBD1400001IY" tvg-name="Bigtime - Free Movies" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LUBD1400001IY_20250107T022345SQUARE.png" group-title="Cinéma" tvg-chno="4870",Bigtime - Free Movies
 https://jmp2.uk/stvp-LUBD1400001IY
-#EXTINF:-1 tvg-id="LUBB700003LI" tvg-name="MyTime Movie Network" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LUBB700003LI_20250107T022320SQUARE.png" group-title="Cinéma" tvg-chno="4875",MyTime Movie Network
-https://jmp2.uk/stvp-LUBB700003LI
 #EXTINF:-1 tvg-id="LUBD14000023A" tvg-name="Grjngo - Western Films" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LUBD14000023A_20250107T022355SQUARE.png" group-title="Cinéma" tvg-chno="4925",Grjngo - Western Films
 https://jmp2.uk/stvp-LUBD14000023A
 #EXTINF:-1 tvg-id="LU3000002MS" tvg-name="Ciné Western" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU3000002MS_20250826T004509SQUARE.png" group-title="Cinéma" tvg-chno="4927",Ciné Western
